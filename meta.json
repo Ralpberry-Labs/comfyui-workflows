@@ -1,0 +1,20 @@
+{
+  "description": "ComfyUI workflows from beginner to advanced: core nodes, model folders, txt2img, img2img, inpainting, LoRA, ControlNet, hires fix, upscaling, Flux and video diffusion, plus tested API-format workflows and a Python API client.",
+  "topics": [
+    "comfyui",
+    "comfyui-workflows",
+    "comfyui-workflow",
+    "stable-diffusion",
+    "sdxl",
+    "flux",
+    "diffusion-models",
+    "controlnet",
+    "lora",
+    "image-generation",
+    "video-generation",
+    "generative-ai",
+    "comfyui-api",
+    "tutorial"
+  ],
+  "pages": true
+}

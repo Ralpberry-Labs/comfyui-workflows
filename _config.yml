@@ -1,0 +1,6 @@
+title: "ComfyUI Workflows: Beginner to Advanced Guide to Nodes, Models and Ready-to-Run Graphs"
+description: "ComfyUI workflows from beginner to advanced: core nodes, model folders, txt2img, img2img, inpainting, LoRA, ControlNet, hires fix, upscaling, Flux and video diffusion, plus tested API-format workflows and a Python API client."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
